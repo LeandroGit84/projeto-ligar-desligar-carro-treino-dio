@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loop</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Passear com o carro</h1>
+      <main>
+        <div>
+          <p id="desligado">Desligado</p>
+          <p id="ponto-morto">Ponto Morto</p>
+          <p id="velocidade-zero">Velocidade Zero</p>
+        </div>
+
+        <p>=========================================================</p>
+        <div>
+          <p class="p-ligar">Ligar</p>
+          <p class="p-desligar" id="p-desligar">Desligar</p>
+
+          <button id="ligar" onclick="ligarVeiculo()">Ligar o carro</button>
+          <button id="desligar" onclick="deligar()">Desligar</button>
+        </div>
+
+        <div>
+          <p class="p-acelerar">Acelerar</p>
+          <p class="p-diminuir-velocidade">Diminuir Velocidade</p>
+
+          <button id="acelerar" onclick="acelerar()">Acelerar</button>
+          <button id="dimVelocidade" onclick="diminuirVelocidade()">
+            Diminuir a velocidade
+          </button>
+        </div>
+        <div>
+          <p class="p-para-direita">Para direita</p>
+          <p class="p-para-esquerda">Para esquerda</p>
+
+          <button id="virarDireita" onclick="virarDireita()">
+            Virar a direita
+          </button>
+          <button id="virarEsquerda" onclick="virarEsquerda()">
+            Virar a esquerda
+          </button>
+        </div>
+      </main>
+    </div>
+
+    <script src="carro.js"></script>
+
+   
+      </body>
+    </html>
+  </body>
+</html>

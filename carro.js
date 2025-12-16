@@ -99,6 +99,7 @@ function acelerar() {
   }
 }
 
+
 function diminuirVelocidade() {
   if (!carroLigado) {
     return;
